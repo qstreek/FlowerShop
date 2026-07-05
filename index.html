@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ЛИЛА - цветочная студия с авторскими букетами, доставкой по Москве и свадебной флористикой."
+    />
+    <title>ЛИЛА - цветочная студия</title>
+    <link rel="stylesheet" href="./styles.css?v=8" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Основная навигация">
+        <a class="brand" href="#top" aria-label="ЛИЛА, на главный экран">
+          <span>ЛИЛА</span>
+          <small>цветочная студия</small>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-menu>
+          <a href="#catalog">Каталог</a>
+          <a href="#chooser">Повод</a>
+          <a href="#delivery">Доставка</a>
+          <a href="#wedding">Свадьбы</a>
+          <a href="#portfolio">Работы</a>
+        </div>
+
+        <div class="nav-actions">
+          <a class="round-link" href="#catalog" aria-label="Поиск по каталогу">⌕</a>
+          <a class="round-link" href="#order" aria-label="Избранное">♡</a>
+          <a class="phone-link" href="tel:+79991234567">+7 999 123-45-67</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img
+          class="hero-image"
+          src="./assets/hero-bouquet.png"
+          alt="Пышный розово-сиреневый букет на темном фоне"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Москва и Московская область</p>
+          <h1>
+            <span>Цветы,</span>
+            <em>которые говорят</em>
+            <span>за вас</span>
+          </h1>
+          <p class="hero-copy">
+            Авторские букеты, нежная упаковка и бережная доставка к моменту, когда слова
+            хочется заменить красотой.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary magnet" href="#catalog"><span>Смотреть каталог</span></a>
+            <a class="btn btn-ghost magnet" href="#order"><span>Быстрый заказ</span></a>
+          </div>
+        </div>
+
+        <div class="hero-badge" aria-label="Ваша эмоция, наше вдохновение">
+          <span>ваша эмоция</span>
+          <strong>наше вдохновение</strong>
+          <i>♡</i>
+        </div>
+
+        <div class="hero-promises" aria-label="Преимущества студии">
+          <div>
+            <span>♡</span>
+            <p>Свежие цветы каждый день</p>
+          </div>
+          <div>
+            <span>✽</span>
+            <p>Авторская сборка флориста</p>
+          </div>
+          <div>
+            <span>▱</span>
+            <p>Доставка точно в срок</p>
+          </div>
+          <div>
+            <span>⌑</span>
+            <p>Фото букета перед отправкой</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section catalog-section" id="catalog">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow dark">Каталог</p>
+              <h2>Букеты для разных настроений</h2>
+            </div>
+            <a class="text-link" href="#order">Собрать свой букет →</a>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card reveal">
+              <button class="favorite" type="button" aria-label="Добавить Нежность в избранное">♡</button>
+              <img src="./assets/bouquet-blush.png" alt="Нежный розовый букет" loading="lazy" />
+              <div class="product-body">
+                <h3>Нежность</h3>
+                <p>Пионы, розы, эустома</p>
+                <strong>от 3 490 ₽</strong>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <button class="favorite" type="button" aria-label="Добавить Лавандовый туман в избранное">♡</button>
+              <img src="./assets/bouquet-lavender.png" alt="Лавандово-розовый букет" loading="lazy" />
+              <div class="product-body">
+                <h3>Лавандовый туман</h3>
+                <p>Сирень, лаванда, розы</p>
+                <strong>от 4 290 ₽</strong>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <button class="favorite" type="button" aria-label="Добавить Пионы мечты в избранное">♡</button>
+              <img src="./assets/bouquet-peony.png" alt="Пышный букет из пионов и роз" loading="lazy" />
+              <div class="product-body">
+                <h3>Пионы мечты</h3>
+                <p>Пионы, розы, эвкалипт</p>
+                <strong>от 5 990 ₽</strong>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <button class="favorite" type="button" aria-label="Добавить Белая классика в избранное">♡</button>
+              <img src="./assets/bouquet-white.png" alt="Белый букет из роз" loading="lazy" />
+              <div class="product-body">
+                <h3>Белая классика</h3>
+                <p>Белые розы, зелень, матовая упаковка</p>
+                <strong>от 4 890 ₽</strong>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <button class="favorite" type="button" aria-label="Добавить Яркий день в избранное">♡</button>
+              <img src="./assets/bouquet-day.png" alt="Яркий розовый букет" loading="lazy" />
+              <div class="product-body">
+                <h3>Яркий день</h3>
+                <p>Розы, хризантемы, сезонные акценты</p>
+                <strong>от 3 990 ₽</strong>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <button class="favorite" type="button" aria-label="Добавить Страстный вечер в избранное">♡</button>
+              <img src="./assets/bouquet-red.png" alt="Красный букет с темными каллами" loading="lazy" />
+              <div class="product-body">
+                <h3>Страстный вечер</h3>
+                <p>Красные розы, ранункулюсы, каллы</p>
+                <strong>от 5 490 ₽</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section chooser-section" id="chooser">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow dark">Подбор</p>
+              <h2>Букет под повод и бюджет</h2>
+            </div>
+            <p class="section-note">Можно выбрать направление, а флорист подберет состав и оттенки.</p>
+          </div>
+
+          <div class="chooser-layout">
+            <div class="chooser-panel reveal">
+              <h3>По поводу</h3>
+              <div class="occasion-list" data-chip-group>
+                <button class="chip is-active" type="button">День рождения</button>
+                <button class="chip" type="button">Любовь</button>
+                <button class="chip" type="button">Свадьба</button>
+                <button class="chip" type="button">Благодарность</button>
+                <button class="chip" type="button">Извините</button>
+                <button class="chip" type="button">Просто так</button>
+              </div>
+            </div>
+
+            <div class="chooser-panel reveal">
+              <h3>По бюджету</h3>
+              <div class="budget-list" data-chip-group>
+                <button class="chip" type="button">до 3 000 ₽</button>
+                <button class="chip is-active" type="button">3 000 - 5 000 ₽</button>
+                <button class="chip" type="button">5 000 - 7 000 ₽</button>
+                <button class="chip" type="button">от 10 000 ₽</button>
+              </div>
+            </div>
+
+            <article class="custom-panel reveal">
+              <div>
+                <p class="eyebrow dark">Не нашли подходящий?</p>
+                <h3>Соберем букет по вашим пожеланиям</h3>
+                <a class="btn btn-primary magnet" href="#order"><span>Собрать букет</span></a>
+              </div>
+              <img src="./assets/bouquet-blush.png" alt="Розовый авторский букет" loading="lazy" />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section service-section" id="delivery">
+        <div class="container service-grid">
+          <article class="service-band lavender delivery-card reveal">
+            <div class="service-copy">
+              <p class="eyebrow dark">Доставка цветов</p>
+              <h2>Привезем аккуратно и вовремя</h2>
+              <p>
+                Доставляем букеты по Москве и МО, заранее согласуем интервал и отправим фото
+                готовой композиции перед выездом.
+              </p>
+              <ul>
+                <li>Доставка от 2 часов</li>
+                <li>Точное время по договоренности</li>
+                <li>Анонимная открытка по желанию</li>
+              </ul>
+              <a class="btn btn-plum magnet" href="#order"><span>Оформить доставку</span></a>
+            </div>
+            <img src="./assets/delivery-scooter.png" alt="Сиреневый скутер с корзиной цветов" loading="lazy" />
+          </article>
+
+          <article class="service-band dark-band subscription-card reveal">
+            <div class="service-copy">
+              <p class="eyebrow light">Подписка</p>
+              <h2>Свежие букеты каждую неделю</h2>
+              <p>
+                Подберем регулярную палитру для дома, офиса или салона: от нежной пастели до
+                выразительных сезонных композиций.
+              </p>
+              <a class="btn btn-primary magnet" href="#order"><span>Выбрать подписку</span></a>
+            </div>
+            <img src="./assets/flower-box.png" alt="Цветочная коробка с розовыми розами" loading="lazy" />
+          </article>
+        </div>
+      </section>
+
+      <section class="section wedding-section" id="wedding">
+        <div class="container wedding-layout">
+          <div class="wedding-copy reveal">
+            <p class="eyebrow dark">Свадебная флористика</p>
+            <h2>Цветы, которые держат настроение всего дня</h2>
+            <p>
+              Собираем букет невесты, оформляем арку, столы и фотозоны. Держим единую палитру,
+              учитываем платье, площадку и свет.
+            </p>
+            <div class="wedding-points">
+              <span>Букет невесты</span>
+              <span>Оформление церемонии</span>
+              <span>Декор банкетного зала</span>
+              <span>Монтаж под ключ</span>
+            </div>
+            <a class="btn btn-plum magnet" href="#portfolio"><span>Смотреть примеры</span></a>
+          </div>
+          <div class="wedding-photo reveal">
+            <img src="./assets/wedding-bride.png" alt="Невеста с нежным свадебным букетом" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section portfolio-section" id="portfolio">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow dark">Наши работы</p>
+              <h2>Палитры, которые уже нашли адресатов</h2>
+            </div>
+            <a class="text-link" href="#order">Обсудить букет →</a>
+          </div>
+
+          <div class="portfolio-grid">
+            <figure class="portfolio-item reveal">
+              <img src="./assets/bouquet-day.png" alt="Яркий авторский букет" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/bouquet-lavender.png" alt="Сиреневый букет" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/bouquet-white.png" alt="Белый букет" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/flower-box.png" alt="Цветочная коробка в розовой палитре" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/bouquet-red.png" alt="Глубокий букет из красных роз" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/bouquet-blush.png" alt="Нежный розовый букет" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/bouquet-peony.png" alt="Розовый букет с пионами" loading="lazy" />
+            </figure>
+            <figure class="portfolio-item reveal">
+              <img src="./assets/hero-bouquet.png" alt="Пышный букет в розово-сиреневой палитре" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews-section">
+        <div class="container reviews-layout">
+          <div class="reviews-copy reveal">
+            <p class="eyebrow dark">Отзывы</p>
+            <h2>Нас рекомендуют, когда важен момент</h2>
+          </div>
+          <div class="review-card reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <strong>Мария</strong>
+            <p>Букет привезли как на фото: свежий, нежный, с открыткой. Доставка вовремя.</p>
+          </div>
+          <div class="review-card reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <strong>Алексей</strong>
+            <p>Заказывал день в день. Флорист быстро предложила палитру, результат отличный.</p>
+          </div>
+          <div class="review-card reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <strong>Екатерина</strong>
+            <p>Свадебный букет выдержал весь день и идеально попал в оформление зала.</p>
+          </div>
+        </div>
+
+        <div class="container stats-row reveal">
+          <div>
+            <strong>5+ лет</strong>
+            <span>работаем для вас</span>
+          </div>
+          <div>
+            <strong>10 000+</strong>
+            <span>счастливых клиентов</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>принимаем заявки</span>
+          </div>
+          <div>
+            <strong>2 часа</strong>
+            <span>быстрая доставка по Москве</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-order" id="order">
+        <div class="container order-layout">
+          <div class="order-copy reveal">
+            <p class="eyebrow light">Быстрый заказ</p>
+            <h2>Оставьте заявку, и мы свяжемся с вами в течение 5 минут</h2>
+            <p>Соберем букет под повод, бюджет и настроение получателя.</p>
+          </div>
+
+          <form class="order-form reveal" data-order-form>
+            <label>
+              <span>Ваше имя</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Телефон</span>
+              <input type="tel" name="phone" autocomplete="tel" required />
+            </label>
+            <label>
+              <span>Повод</span>
+              <select name="occasion" required>
+                <option value="">Выберите</option>
+                <option>День рождения</option>
+                <option>Свадьба</option>
+                <option>Любовь</option>
+                <option>Просто так</option>
+              </select>
+            </label>
+            <label>
+              <span>Бюджет</span>
+              <select name="budget" required>
+                <option value="">Выберите</option>
+                <option>до 3 000 ₽</option>
+                <option>3 000 - 5 000 ₽</option>
+                <option>5 000 - 7 000 ₽</option>
+                <option>от 10 000 ₽</option>
+              </select>
+            </label>
+            <button class="btn btn-primary magnet" type="submit"><span>Отправить заявку</span></button>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#top">
+            <span>ЛИЛА</span>
+            <small>цветочная студия</small>
+          </a>
+          <p>Цветы, которые говорят за вас.</p>
+        </div>
+        <div>
+          <h3>Навигация</h3>
+          <a href="#catalog">Каталог</a>
+          <a href="#delivery">Доставка</a>
+          <a href="#wedding">Свадьбы</a>
+          <a href="#portfolio">Работы</a>
+        </div>
+        <div>
+          <h3>Контакты</h3>
+          <a href="tel:+79991234567">+7 999 123-45-67</a>
+          <a href="mailto:hello@lila-studio.ru">hello@lila-studio.ru</a>
+          <span>Москва, ул. Цветочная, 25</span>
+        </div>
+        <div>
+          <h3>Мы на связи</h3>
+          <p class="status"><span></span> Принимаем заказы</p>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Ваш e-mail" aria-label="Ваш e-mail" />
+            <button type="button" aria-label="Подписаться">↗</button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Цветочная студия «ЛИЛА»</span>
+        <span>Сделано с любовью к деталям</span>
+      </div>
+    </footer>
+
+    <script src="./script.js?v=8"></script>
+  </body>
+</html>
